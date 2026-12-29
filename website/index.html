@@ -221,8 +221,13 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 .facts dt{color:var(--mute);font-size:13px}.facts dd{font-weight:500}
 .prop-txt>p{color:#c4d2c0;font-size:15px;margin-bottom:24px}
 .prop-btns{display:flex;flex-wrap:wrap;gap:10px}
-.prop-more{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;color:var(--g);font-weight:500}
-.prop-more:hover{color:var(--g-2)}
+.prop-full{flex:1 1 100%;justify-content:center}
+.prop h3 a:hover{color:var(--g-2)}
+.prop-img img{transition:transform 1s var(--ease)}.prop-img:hover img{transform:scale(1.03)}
+.pfull{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#07130c;color:#fff}
+.pfull[open]{display:flex;flex-direction:column}
+.pfull button{flex:none;align-self:flex-start;min-height:48px;padding:0 20px;font-weight:500;color:var(--g)}
+.pfull iframe{flex:1;width:100%;border:0;background:#07130c}
 .ph-top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:28px 0 14px}
 .ph-top b{font-size:20px;font-weight:600;letter-spacing:-.02em}
 .ph-nav{display:flex;gap:8px}
@@ -510,9 +515,9 @@ footer{padding:80px 0 40px;border-top:1px solid var(--line)}
       <p class="sub rv d2">Off-market opportunities for investors looking for their next project.</p>
     </div>
     <article class="prop">
-      <div class="prop-img"><img src="properties/2516-county-line-rd/photos/161.jpg" alt="Front of the brick house at 2516 County Line Rd SW" loading="lazy"><span>Off-market</span></div>
+      <a class="prop-img" data-prop href="properties/2516-county-line-rd/" aria-label="See full details for 2516 County Line Rd SW"><img src="properties/2516-county-line-rd/photos/161.jpg" alt="Front of the brick house at 2516 County Line Rd SW" loading="lazy"><span>Off-market</span></a>
       <div class="prop-txt">
-        <h3>2516 County Line Rd SW</h3>
+        <h3><a data-prop href="properties/2516-county-line-rd/">2516 County Line Rd SW</a></h3>
         <div class="prop-loc">Atlanta, GA 30331 · Fairway Acres</div>
         <div class="prop-price">$120,000<small>asking price</small></div>
         <dl class="facts">
@@ -521,10 +526,10 @@ footer{padding:80px 0 40px;border-top:1px solid var(--line)}
         </dl>
         <p>Vacant and ready for a full renovation. The basement opens from both inside and outside the home. Please arrange access before visiting, and stay off the damaged rear deck.</p>
         <div class="prop-btns">
-          <a class="btn btn-g" href="tel:+17707152915">Call 770-715-2915</a>
-          <a class="btn btn-o" href="mailto:Majorrealestatellc1@gmail.com?subject=2516%20County%20Line%20Rd%20SW">Email about access or offers</a>
+          <a class="btn btn-g prop-full" data-prop href="properties/2516-county-line-rd/">See full property details</a>
+          <a class="btn btn-o" href="tel:+17707152915">Call 770-715-2915</a>
+          <a class="btn btn-o" href="mailto:Majorrealestatellc1@gmail.com?subject=2516%20County%20Line%20Rd%20SW">Email us</a>
         </div>
-        <a class="prop-more" href="properties/2516-county-line-rd/">View the full listing page</a>
       </div>
     </article>
     <div class="ph-top"><b>Photos</b><div class="ph-nav"><button type="button" id="phPrev" aria-label="Previous photos">←</button><button type="button" id="phNext" aria-label="Next photos">→</button></div></div>
