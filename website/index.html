@@ -205,6 +205,40 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 .quote span{font-family:var(--m);font-size:12px;text-transform:uppercase;letter-spacing:.06em;opacity:.7}
 .gal-stack{display:grid;gap:16px}
 
+
+/* PROPERTIES */
+#prop{scroll-margin-top:80px}
+.prop{display:grid;grid-template-columns:1.15fr 1fr;border-radius:28px;overflow:hidden;background:var(--bg-2);border:1px solid var(--line)}
+.prop-img{position:relative;min-height:460px}
+.prop-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:25% 50%}
+.prop-img span{position:absolute;left:20px;top:20px;background:var(--g);color:var(--ink);font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px}
+.prop-txt{padding:44px;min-width:0}
+.prop-txt h3{font-size:36px;line-height:1.08}
+.prop-loc{color:var(--mute);margin:8px 0 18px}
+.prop-price{font-size:46px;font-weight:600;letter-spacing:-.04em;line-height:1;color:var(--g)}
+.prop-price small{font-size:15px;font-weight:400;letter-spacing:0;color:var(--mute);margin-left:8px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 14px;margin:26px 0;padding:22px 0;border:solid var(--line);border-width:1px 0}
+.facts dt{color:var(--mute);font-size:13px}.facts dd{font-weight:500}
+.prop-txt>p{color:#c4d2c0;font-size:15px;margin-bottom:24px}
+.prop-btns{display:flex;flex-wrap:wrap;gap:10px}
+.prop-more{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;color:var(--g);font-weight:500}
+.prop-more:hover{color:var(--g-2)}
+.ph-top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:28px 0 14px}
+.ph-top b{font-size:20px;font-weight:600;letter-spacing:-.02em}
+.ph-nav{display:flex;gap:8px}
+.ph-nav button,.pbox button{min-width:48px;height:48px;padding:0 18px;border-radius:999px;border:1px solid var(--line-2);background:var(--bg-2)}
+.ph-nav button:hover,.pbox button:hover{border-color:var(--g)}
+.ps-row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-color:var(--g-d) transparent}
+.ps{display:flex;flex-direction:column;justify-content:flex-start;flex:0 0 300px;min-width:0;scroll-snap-align:start;text-align:left;font-size:14px;color:var(--mute)}
+.ps img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px;margin-bottom:8px}
+.pbox{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;border:0;background:#050d08;color:#fff}
+.pbox[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:16px}
+.pbox img{min-height:0;max-width:100%;max-height:calc(100% - 130px);object-fit:contain;border-radius:12px}
+.pbox div{display:flex;gap:8px}
+#prop :focus-visible,.pbox :focus-visible{outline:2px solid var(--g);outline-offset:3px}
+@media (max-width:1000px){.prop{grid-template-columns:1fr}.prop-img{min-height:0;aspect-ratio:4/3}}
+@media (max-width:600px){.prop-txt{padding:26px 22px}.prop-txt h3{font-size:30px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.ps{flex-basis:76%}.prop-btns .btn{flex:1 1 100%;justify-content:center}}
+
 /* CTA band */
 .cta-band{border-radius:32px;padding:70px 60px;background:radial-gradient(600px 300px at 90% 10%,rgba(255,255,255,.25),transparent 60%),linear-gradient(135deg,var(--g),#4f9228);color:var(--ink);display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;overflow:hidden;position:relative}
 .cta-band h2{font-size:clamp(34px,4.4vw,56px)}
@@ -326,6 +360,7 @@ footer{padding:80px 0 40px;border-top:1px solid var(--line)}
     <a href="#calc">Calculator</a>
     <a href="#process">Process</a>
     <a href="#record">Closings</a>
+    <a href="#prop">Properties</a>
     <a href="#faq">FAQ</a>
   </div>
   <button class="btn" data-open>Get my offer</button>
@@ -467,6 +502,37 @@ footer{padding:80px 0 40px;border-top:1px solid var(--line)}
   </div>
 </section>
 
+<!-- PROPERTIES -->
+<section id="prop" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="tag rv">For buyers</span><h2 class="rv d1">Available property.</h2></div>
+      <p class="sub rv d2">Off-market opportunities for investors looking for their next project.</p>
+    </div>
+    <article class="prop">
+      <div class="prop-img"><img src="properties/2516-county-line-rd/photos/161.jpg" alt="Front of the brick house at 2516 County Line Rd SW" loading="lazy"><span>Off-market</span></div>
+      <div class="prop-txt">
+        <h3>2516 County Line Rd SW</h3>
+        <div class="prop-loc">Atlanta, GA 30331 · Fairway Acres</div>
+        <div class="prop-price">$120,000<small>asking price</small></div>
+        <dl class="facts">
+          <div><dt>Bedrooms</dt><dd>3</dd></div><div><dt>Bathrooms</dt><dd>2</dd></div><div><dt>Living area</dt><dd>1,400 sq ft</dd></div>
+          <div><dt>Lot</dt><dd>1.06 acres</dd></div><div><dt>Built</dt><dd>1961, brick</dd></div><div><dt>Basement</dt><dd>Partial, ~500 sq ft</dd></div>
+        </dl>
+        <p>Vacant and ready for a full renovation. The basement opens from both inside and outside the home. Please arrange access before visiting, and stay off the damaged rear deck.</p>
+        <div class="prop-btns">
+          <a class="btn btn-g" href="tel:+17707152915">Call 770-715-2915</a>
+          <a class="btn btn-o" href="mailto:Majorrealestatellc1@gmail.com?subject=2516%20County%20Line%20Rd%20SW">Email about access or offers</a>
+        </div>
+        <a class="prop-more" href="properties/2516-county-line-rd/">View the full listing page</a>
+      </div>
+    </article>
+    <div class="ph-top"><b>Photos</b><div class="ph-nav"><button type="button" id="phPrev" aria-label="Previous photos">←</button><button type="button" id="phNext" aria-label="Next photos">→</button></div></div>
+    <div class="ps-row" id="psRow" tabindex="0" aria-label="Property photos"><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/161.jpg"><img src="properties/2516-county-line-rd/photos/161-s.jpg" width="760" height="570" alt="Front of the house" loading="lazy"><span>Front of the house</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/165.jpg"><img src="properties/2516-county-line-rd/photos/165-s.jpg" width="760" height="570" alt="Side view with basement-level windows" loading="lazy"><span>Side view with basement-level windows</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/173.jpg"><img src="properties/2516-county-line-rd/photos/173-s.jpg" width="760" height="570" alt="Front walk along the brick" loading="lazy"><span>Front walk along the brick</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/156.jpg"><img src="properties/2516-county-line-rd/photos/156-s.jpg" width="760" height="570" alt="Open front lawn" loading="lazy"><span>Open front lawn</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/168.jpg"><img src="properties/2516-county-line-rd/photos/168-s.jpg" width="760" height="570" alt="Cleared area behind the house" loading="lazy"><span>Cleared area behind the house</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/172.jpg"><img src="properties/2516-county-line-rd/photos/172-s.jpg" width="760" height="570" alt="Rear patio and French doors" loading="lazy"><span>Rear patio and French doors</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/167.jpg"><img src="properties/2516-county-line-rd/photos/167-s.jpg" width="760" height="570" alt="Rear of the house and deck" loading="lazy"><span>Rear of the house and deck</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/189.jpg"><img src="properties/2516-county-line-rd/photos/189-s.jpg" width="760" height="570" alt="Rear deck, needs rebuilding" loading="lazy"><span>Rear deck, needs rebuilding</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/178.jpg"><img src="properties/2516-county-line-rd/photos/178-s.jpg" width="760" height="570" alt="Living room with hardwood floors" loading="lazy"><span>Living room with hardwood floors</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/180.jpg"><img src="properties/2516-county-line-rd/photos/180-s.jpg" width="760" height="570" alt="Living room into dining area and kitchen" loading="lazy"><span>Living room into dining area and kitchen</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/176.jpg"><img src="properties/2516-county-line-rd/photos/176-s.jpg" width="760" height="570" alt="Living room toward the hall" loading="lazy"><span>Living room toward the hall</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/187.jpg"><img src="properties/2516-county-line-rd/photos/187-s.jpg" width="760" height="570" alt="Dining area with French doors" loading="lazy"><span>Dining area with French doors</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/203.jpg"><img src="properties/2516-county-line-rd/photos/203-s.jpg" width="760" height="570" alt="Bedroom with attached bath" loading="lazy"><span>Bedroom with attached bath</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/205.jpg"><img src="properties/2516-county-line-rd/photos/205-s.jpg" width="760" height="570" alt="Bathroom" loading="lazy"><span>Bathroom</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/183.jpg"><img src="properties/2516-county-line-rd/photos/183-s.jpg" width="760" height="570" alt="Kitchen" loading="lazy"><span>Kitchen</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/201.jpg"><img src="properties/2516-county-line-rd/photos/201-s.jpg" width="760" height="570" alt="Hallway" loading="lazy"><span>Hallway</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/216.jpg"><img src="properties/2516-county-line-rd/photos/216-s.jpg" width="760" height="570" alt="Main basement room and interior stairs" loading="lazy"><span>Main basement room and interior stairs</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/218.jpg"><img src="properties/2516-county-line-rd/photos/218-s.jpg" width="760" height="570" alt="Basement room" loading="lazy"><span>Basement room</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/221.jpg"><img src="properties/2516-county-line-rd/photos/221-s.jpg" width="760" height="570" alt="Basement room with window" loading="lazy"><span>Basement room with window</span></button><button type="button" class="ps" data-full="properties/2516-county-line-rd/photos/231.jpg"><img src="properties/2516-county-line-rd/photos/231-s.jpg" width="760" height="570" alt="Mechanical area" loading="lazy"><span>Mechanical area</span></button></div>
+  </div>
+</section>
+<dialog class="pbox" id="pbox" aria-label="Photo viewer"><img id="pbImg" alt=""><span id="pbCap"></span><div><button type="button" id="pbPrev">Previous</button><button type="button" id="pbNext">Next</button><button type="button" id="pbX">Close</button></div></dialog>
+
 <!-- CTA -->
 <section style="padding-top:20px">
   <div class="wrap">
@@ -494,7 +560,7 @@ footer{padding:80px 0 40px;border-top:1px solid var(--line)}
     <div class="ft">
       <div><img src="img/logo-light.png" alt="Major Real Estate"><p style="color:var(--mute);margin-top:18px;max-width:280px;font-size:14px">Atlanta, Georgia. Making major differences in the community.</p></div>
       <div><h5>Sellers</h5><a href="#" data-open>Get an offer</a><a href="#calc">Calculator</a><a href="#process">How it works</a></div>
-      <div><h5>Company</h5><a href="#record">Closings</a><a href="https://linktr.ee/majorrealestatellc1" target="_blank" rel="noopener">Join the team</a><a href="#faq">FAQ</a></div>
+      <div><h5>Company</h5><a href="#prop">Available properties</a><a href="#record">Closings</a><a href="https://linktr.ee/majorrealestatellc1" target="_blank" rel="noopener">Join the team</a><a href="#faq">FAQ</a></div>
       <div><h5>Follow</h5><a href="https://www.instagram.com/majorrealestatellc/" target="_blank" rel="noopener">Instagram</a><a href="https://linktr.ee/majorrealestatellc1" target="_blank" rel="noopener">Linktree</a></div>
     </div>
     <div class="fb"><span>© 2026 Major Real Estate LLC</span><span>@majorrealestatellc</span></div>
@@ -634,6 +700,16 @@ $('#next').onclick=()=>{
 $('#back').onclick=()=>go(Math.max(1,step-1));
 $$('.inp').forEach(i=>i.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('#next').click()}}));
 $('#copy').onclick=async e=>{try{await navigator.clipboard.writeText($('#sum').textContent);e.target.textContent='Copied ✓'}catch{e.target.textContent='Select text above to copy'}};
+
+/* property photos */
+{const row=$('#psRow'),ph=$$('.ps'),box=$('#pbox');let n=0;
+const show=k=>{n=(k+ph.length)%ph.length;$('#pbImg').src=ph[n].dataset.full;$('#pbImg').alt=$('#pbCap').textContent=ph[n].textContent};
+const slide=d=>row.scrollBy({left:d*(ph[0].offsetWidth+14),behavior:'smooth'});
+$('#phPrev').onclick=()=>slide(-1);$('#phNext').onclick=()=>slide(1);
+ph.forEach((b,i)=>b.onclick=()=>{show(i);box.showModal();document.body.style.overflow='hidden'});
+$('#pbPrev').onclick=()=>show(n-1);$('#pbNext').onclick=()=>show(n+1);$('#pbX').onclick=()=>box.close();
+box.addEventListener('close',()=>document.body.style.overflow='');
+box.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(n-1);if(e.key==='ArrowRight')show(n+1)})}
 </script>
 </body>
 </html>
